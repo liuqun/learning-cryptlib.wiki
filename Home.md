@@ -19,3 +19,6 @@ rpmbuild -bb $HOME/rpmbuild/SPECS/cryptlib.spec
 Cryptlib源码包下载地址:
 - ftp://ftp.franken.de/pub/crypt/cryptlib/
  其中包括[Cryptlib开发手册](ftp://ftp.franken.de/pub/crypt/cryptlib/manual.pdf)和源码包[cl3431.zip](ftp://ftp.franken.de/pub/crypt/cryptlib/cl3431.zip)
+
+Cryptlib官方提供的样例代码:
+- http://www.cryptlib.com/security-software/programming-code-examples
